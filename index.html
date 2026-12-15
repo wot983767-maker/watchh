@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WatchPay — Official Android App Download</title>
+  <meta
+    name="description"
+    content="Welcome to WatchPay. Enjoy loyalty rewards and gifts on your online orders. Download the official WatchPay Android app."
+  />
+  <meta name="theme-color" content="#f8fafc" />
+  <meta property="og:title" content="WatchPay — Official Android App Download" />
+  <meta
+    property="og:description"
+    content="Enjoy loyalty rewards and gifts on your online orders. Download the official WatchPay Android app."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="WatchPay Logo" class="brand-logo" />
+        <span class="brand-name">Watch<span>Pay</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-to-download">How to Install</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-glow btn-sm js-download-btn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download App</span>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#features" class="mobile-link">Features</a>
+      <a href="#how-to-download" class="mobile-link">How to Install</a>
+      <a href="terms.html" class="mobile-link">Terms &amp; Conditions</a>
+      <a href="privacy.html" class="mobile-link">Privacy Policy</a>
+      <button type="button" class="btn-glow btn-block js-download-btn">
+        Download WatchPay
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Mobile-only Top: Big Square Logo + Download Button -->
+        <div class="mobile-hero-top">
+          <div class="mobile-big-logo-wrap">
+            <img src="logo.png" alt="WatchPay App Logo" class="mobile-big-logo" />
+          </div>
+          <div class="mobile-app-label">
+            <span>WatchPay</span>
+            <span class="mobile-app-tag">Android</span>
+          </div>
+          <div class="cta-wrapper" data-download-group>
+            <button type="button" class="btn-glow btn-lg js-download-btn">
+              <svg class="icon-md btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span class="btn-label">Download WatchPay</span>
+            </button>
+
+            <div class="download-status hidden" role="status" aria-live="polite">
+              <svg class="icon-sm status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <div>
+                <p class="status-title">Download started for <strong>WatchPay</strong></p>
+                <p class="status-sub">
+                  If it didn&apos;t start automatically,
+                  <a href="watchpay.apk" download="watchpay.apk">tap here for direct download</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-badge">
+            <img src="logo.png" alt="WatchPay Official Logo" class="badge-logo" />
+            <span class="badge-title">WatchPay</span>
+            <span class="badge-dot">•</span>
+            <span class="badge-platform">
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+              Android App
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Welcome to <span class="gradient-text">WatchPay</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Get extra value, loyalty rewards, and gifts on your online orders.
+          </p>
+
+          <p class="hero-desc">
+            WatchPay is a modern Android application where you can book your online orders, track your bookings in one
+            user-friendly dashboard, and unlock loyalty rewards and gifts on eligible completed orders.
+          </p>
+
+          <!-- Primary Download CTA (Desktop) -->
+          <div class="cta-wrapper desktop-only-cta" data-download-group>
+            <button type="button" class="btn-glow btn-lg js-download-btn">
+              <svg class="icon-md btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span class="btn-label">Download WatchPay</span>
+            </button>
+
+            <div class="download-status hidden" role="status" aria-live="polite">
+              <svg class="icon-sm status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <div>
+                <p class="status-title">Download started for <strong>WatchPay</strong></p>
+                <p class="status-sub">
+                  If it didn&apos;t start automatically,
+                  <a href="watchpay.apk" download="watchpay.apk">tap here for direct download</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- App Metadata -->
+          <div class="meta-row">
+            <span class="meta-item">
+              <svg class="icon-sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+              Platform: Android
+            </span>
+            <span class="meta-item">
+              <svg class="icon-sm text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              App Size: 13.0 MB
+            </span>
+            <span class="meta-item">
+              <svg class="icon-sm text-indigo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+              Official WatchPay App
+            </span>
+          </div>
+
+          <!-- Trust Pills -->
+          <div class="trust-grid">
+            <div class="trust-pill">
+              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>No External Redirects</span>
+            </div>
+            <div class="trust-pill">
+              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Clean Android Interface</span>
+            </div>
+            <div class="trust-pill">
+              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Transparent Policies</span>
+            </div>
+            <div class="trust-pill">
+              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Fast Mobile Setup</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smartphone Mockup -->
+        <div class="hero-mockup">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-status">
+                <span>9:41</span>
+                <div class="phone-notch"></div>
+                <span class="phone-signal"><span class="signal-dot"></span>5G</span>
+              </div>
+
+              <div class="app-topbar">
+                <div class="app-brand">
+                  <img src="logo.png" alt="WatchPay App Icon" class="app-icon" />
+                  <div>
+                    <p class="app-title">WatchPay</p>
+                    <p class="app-sub">Digital Journey Hub</p>
+                  </div>
+                </div>
+                <div class="app-bell" aria-hidden="true">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="app-hero-card">
+                <div class="app-card-top">
+                  <span class="app-pill">Active Session</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <p class="app-card-title">Welcome Back</p>
+                <p class="app-card-desc">
+                  Your dashboard is synced and ready for today&apos;s digital activities.
+                </p>
+              </div>
+
+              <div class="app-mini-grid">
+                <div class="app-mini-card">
+                  <div class="mini-icon blue">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="7" height="7" />
+                      <rect x="14" y="3" width="7" height="7" />
+                      <rect x="14" y="14" width="7" height="7" />
+                      <rect x="3" y="14" width="7" height="7" />
+                    </svg>
+                  </div>
+                  <p class="mini-title">Dashboard</p>
+                  <p class="mini-sub">Clean overview</p>
+                </div>
+                <div class="app-mini-card">
+                  <div class="mini-icon violet">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                    </svg>
+                  </div>
+                  <p class="mini-title">Activity</p>
+                  <p class="mini-sub">Real-time sync</p>
+                </div>
+              </div>
+
+              <div class="app-status-list">
+                <div class="app-status-row">
+                  <span>Account Access</span>
+                  <span class="badge-verified">Verified</span>
+                </div>
+                <div class="app-status-row">
+                  <span>Android Build</span>
+                  <span class="text-muted">Optimized</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Built for Mobile</span>
+          <h2 class="section-title">Thoughtfully Crafted Features</h2>
+          <p class="section-desc">
+            Every part of WatchPay is focused on clarity, speed, and a dependable Android experience.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-blue">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
+              </svg>
+            </div>
+            <h3>Easy to Use</h3>
+            <p>Designed with intuitive navigation and clear layouts so you can find what you need from day one without a learning curve.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-indigo">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z" />
+              </svg>
+            </div>
+            <h3>Smooth User Experience</h3>
+            <p>Fluid transitions, responsive touch controls, and a distraction-free mobile interface crafted for everyday Android use.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-emerald">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+            </div>
+            <h3>Secure Account Access</h3>
+            <p>Structured sign-in and account controls that help keep your personal profile and session access organized and protected.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-amber">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Fast Performance</h3>
+            <p>Lightweight Android architecture built for quick startup times, minimal lag, and efficient battery and data usage.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-violet">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" />
+                <rect x="14" y="3" width="7" height="7" />
+                <rect x="14" y="14" width="7" height="7" />
+                <rect x="3" y="14" width="7" height="7" />
+              </svg>
+            </div>
+            <h3>User-Friendly Dashboard</h3>
+            <p>A clean central hub displaying your activity overview, key tools, and account status in one organized view.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <div class="feature-icon icon-sky">
+              <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10" />
+                <polyline points="1 20 1 14 7 14" />
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+              </svg>
+            </div>
+            <h3>Regular Updates</h3>
+            <p>Ongoing refinements, stability improvements, and feature enhancements to keep the WatchPay experience reliable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Download Section -->
+    <section id="how-to-download" class="section">
+      <div class="container">
+        <div class="glass-card install-box">
+          <div class="section-head">
+            <span class="section-tag tag-blue">Quick 3-Step Setup</span>
+            <h2 class="section-title">How to Download &amp; Install</h2>
+            <p class="section-desc">
+              Installing WatchPay on your Android phone takes less than a minute.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-top">
+                <div class="step-icon">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z" />
+                    <path d="M13 13l6 6" />
+                  </svg>
+                </div>
+                <span class="step-num">01</span>
+              </div>
+              <h3>Click the Download button</h3>
+              <p>Tap &ldquo;Download WatchPay&rdquo; on this page. Your browser will immediately begin fetching the official WatchPay installer.</p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-top">
+                <div class="step-icon">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                </div>
+                <span class="step-num">02</span>
+              </div>
+              <h3>Download the WatchPay App</h3>
+              <p>Wait a few moments for the WatchPay Android package to finish downloading in your browser Downloads.</p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-top">
+                <div class="step-icon">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                    <line x1="12" y1="18" x2="12.01" y2="18" />
+                  </svg>
+                </div>
+                <span class="step-num">03</span>
+              </div>
+              <h3>Install WatchPay on Android</h3>
+              <p>Open the downloaded WatchPay installer, confirm installation when prompted, and launch WatchPay from your home screen.</p>
+            </div>
+          </div>
+
+          <div class="android-notice">
+            <svg class="icon-md notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <div>
+              <p class="notice-title">Android Installation Permission Notice</p>
+              <p class="notice-text">
+                Because you are installing WatchPay directly from our official website, Android may display a standard prompt asking you to allow installation from this source (your browser or Files app). Tap <strong>Settings</strong> &rarr; enable <strong>Allow from this source</strong>, then return and tap <strong>Install</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="install-bottom" data-download-group>
+            <p class="install-ready">
+              Ready to install? Official Android app: <strong>WatchPay</strong>
+            </p>
+            <div class="install-cta">
+              <button type="button" class="btn-glow btn-md js-download-btn">
+                <svg class="icon-sm btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span class="btn-label">Download WatchPay</span>
+              </button>
+              <div class="download-status hidden" role="status" aria-live="polite">
+                <svg class="icon-sm status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                <div>
+                  <p class="status-title">Download started for <strong>WatchPay</strong></p>
+                  <p class="status-sub">
+                    If it didn&apos;t start automatically,
+                    <a href="watchpay.apk" download="watchpay.apk">tap here for direct download</a>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="glass-card compliance-box">
+          <div class="compliance-item">
+            <h4>Transparent App Information</h4>
+            <p>
+              WatchPay is an independent Android application distributed directly from our official website.
+              We do not make guarantees of fixed income, financial returns, or monetary rewards.
+            </p>
+          </div>
+          <div class="compliance-item">
+            <h4>Support &amp; Data Requests</h4>
+            <p>
+              Need help with installation, account access, or data deletion? Email us anytime at
+              <a href="mailto:support@watchpay.app">support@watchpay.app</a> or review our
+              <a href="privacy.html">Privacy Policy</a> &amp; <a href="terms.html">Terms &amp; Conditions</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="logo.png" alt="WatchPay Logo" class="brand-logo" />
+            <span class="brand-name">Watch<span>Pay</span></span>
+          </a>
+          <p>
+            WatchPay is an Android application crafted for a smarter, smoother, and more organized digital journey.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="watchpay.apk" download="watchpay.apk">Download App</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="privacy.html#data-deletion">Data Deletion</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p class="footer-contact-note">
+            Questions about WatchPay, installation, or your account? Reach out to our support team.
+          </p>
+          <a href="mailto:support@watchpay.app" class="footer-email">support@watchpay.app</a>
+        </div>
+      </div>
+
+      <p class="meta-disclaimer">
+        Disclaimer: This website is an independent official page for WatchPay and is not a part of, endorsed by, or affiliated with Meta Platforms, Inc., Instagram&trade;, Facebook&trade;, or Google LLC. Android&trade; is a trademark of Google LLC.
+      </p>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 WatchPay. All Rights Reserved.</p>
+        <p>Official WatchPay Android App</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Non-intrusive Cookie & Privacy Notice -->
+  <div class="cookie-banner hidden" id="cookieBanner" role="dialog" aria-label="Privacy and cookie notice">
+    <p class="cookie-text">
+      We use essential storage and optional campaign analytics to measure ad performance. See our
+      <a href="privacy.html">Privacy Policy</a>.
+    </p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn cookie-decline" id="cookieDecline">Essential Only</button>
+      <button type="button" class="cookie-btn cookie-accept" id="cookieAccept">Accept</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
